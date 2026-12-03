@@ -1,0 +1,6 @@
+.lake/
+*.pdf
+*.aux
+*.log
+*.olean
+*.ilean

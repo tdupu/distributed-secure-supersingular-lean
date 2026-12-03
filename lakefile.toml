@@ -1,0 +1,12 @@
+name = "SupersingularShifts"
+version = "0.1.0"
+defaultTargets = ["SupersingularShifts"]
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "85ed0984159b8de1ed8c11541105bb1d89c787e4"
+
+[[lean_lib]]
+name = "SupersingularShifts"
+globs = ["SupersingularShifts.*"]
